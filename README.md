@@ -48,11 +48,6 @@ todo-list-api/
 
 ## Installation and Setup
 
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/Yusufali63/todo-list-api.git
-```
 
 ### 2. Open the project folder
 
@@ -121,7 +116,7 @@ This project uses MongoDB Atlas for persistent data storage and Mongoose for dat
 
 ## Author
 
-Yusuf Ali
+Nirmal Basyal
 
 BIT Student  
 Model Institute of Technology
