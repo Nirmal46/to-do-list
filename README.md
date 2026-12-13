@@ -68,7 +68,7 @@ Create a `.env` file in the root directory.
 Add your MongoDB connection string:
 
 ```env
-PORT=5000
+PORT=5001
 MONGO_URI=your_mongodb_connection_string
 ```
 
